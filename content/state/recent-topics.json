@@ -1,6 +1,17 @@
 {
   "window": [
     {
+      "date": "2026-11-30",
+      "slug": "echo-of-enoughness",
+      "tags": [
+        "gratitude",
+        "mindset",
+        "attention",
+        "connection"
+      ],
+      "conceptSummary": "This micro-essay connects to the 'Gratitude' theme by focusing on how the sustained 'echo' of appreciation, rather than just the initial feeling, deepens one's recognition of inherent 'enoughness' and lasting contentment."
+    },
+    {
       "date": "2026-11-27",
       "slug": "quiet-permission-enough",
       "tags": [
@@ -316,18 +327,6 @@
         "mindset"
       ],
       "conceptSummary": "This essay connects to the 'Friction' theme by arguing that avoiding necessary, short-term communicative friction often leads to greater, long-term relational resistance and strain."
-    },
-    {
-      "date": "2026-10-01",
-      "slug": "weight-of-easy-path",
-      "tags": [
-        "friction",
-        "mindset",
-        "discipline",
-        "decisions",
-        "philosophy"
-      ],
-      "conceptSummary": "This essay connects to the 'Friction' theme by arguing that not all friction is bad; some forms of resistance are crucial for building capacity, deepening experience, and clarifying value, countering the modern obsession with total ease."
     }
   ]
 }
