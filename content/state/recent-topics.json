@@ -1,6 +1,16 @@
 {
   "window": [
     {
+      "date": "2026-12-14",
+      "slug": "the-weight-of-the-unsaid",
+      "tags": [
+        "mindset",
+        "connection",
+        "discipline"
+      ],
+      "conceptSummary": "This issue addresses the monthly theme of endings by focusing on the necessity of closing relational loops rather than letting them linger indefinitely."
+    },
+    {
       "date": "2026-12-11",
       "slug": "closing-the-ledger",
       "tags": [
@@ -309,17 +319,6 @@
     {
       "date": "2026-10-12",
       "slug": "weight-of-unsaid",
-      "tags": [
-        "friction",
-        "communication",
-        "connection",
-        "mindset"
-      ],
-      "conceptSummary": "This micro-essay connects to the 'Friction' theme by arguing that avoiding necessary, short-term communicative friction often leads to greater, long-term relational resistance and strain."
-    },
-    {
-      "date": "2026-10-09",
-      "slug": "friction-of-truth",
       "tags": [
         "friction",
         "communication",
