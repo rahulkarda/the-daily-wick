@@ -1,6 +1,17 @@
 {
   "window": [
     {
+      "date": "2026-12-15",
+      "slug": "the-weight-of-the-unsaid",
+      "tags": [
+        "connection",
+        "mindset",
+        "philosophy",
+        "foundations"
+      ],
+      "conceptSummary": "This essay addresses the monthly theme of endings by arguing that true closure requires auditing and resolving lingering relational silences before stepping into a new year."
+    },
+    {
       "date": "2026-12-14",
       "slug": "the-weight-of-the-unsaid",
       "tags": [
@@ -315,17 +326,6 @@
         "mindset"
       ],
       "conceptSummary": "This essay connects to the 'Friction' theme by arguing that avoiding necessary, immediate communicative friction leads to greater, long-term relational resistance and strain, highlighting the costs of ease in human connection."
-    },
-    {
-      "date": "2026-10-12",
-      "slug": "weight-of-unsaid",
-      "tags": [
-        "friction",
-        "communication",
-        "connection",
-        "mindset"
-      ],
-      "conceptSummary": "This micro-essay connects to the 'Friction' theme by arguing that avoiding necessary, short-term communicative friction often leads to greater, long-term relational resistance and strain."
     }
   ]
 }
