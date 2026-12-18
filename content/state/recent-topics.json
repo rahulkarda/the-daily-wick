@@ -1,6 +1,16 @@
 {
   "window": [
     {
+      "date": "2026-12-18",
+      "slug": "closing-the-unsaid",
+      "tags": [
+        "connection",
+        "mindset",
+        "philosophy"
+      ],
+      "conceptSummary": "This micro-essay connects to the endings theme by focusing on closing relational loops rather than administrative ones."
+    },
+    {
       "date": "2026-12-16",
       "slug": "closing-the-unclosed",
       "tags": [
@@ -315,17 +325,6 @@
         "design"
       ],
       "conceptSummary": "This essay connects to the 'Friction' theme by arguing that excessive choice, often seen as ease, actually creates a psychological friction that paralyzes decision-making, and that useful constraints can reduce this cognitive load."
-    },
-    {
-      "date": "2026-10-14",
-      "slug": "unsaid-weight",
-      "tags": [
-        "friction",
-        "communication",
-        "connection",
-        "mindset"
-      ],
-      "conceptSummary": "This micro-essay connects to the 'Friction' theme by arguing that avoiding necessary, short-term communicative friction often leads to greater, long-term relational resistance and strain."
     }
   ]
 }
