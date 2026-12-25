@@ -1,6 +1,17 @@
 {
   "window": [
     {
+      "date": "2026-12-25",
+      "slug": "on-leaving-things-unfinished",
+      "tags": [
+        "mindset",
+        "decisions",
+        "foundations",
+        "stillness"
+      ],
+      "conceptSummary": "This piece addresses the monthly theme of endings by arguing that true closure at year-end involves abandoning dead loops rather than frantically trying to finish everything."
+    },
+    {
       "date": "2026-12-23",
       "slug": "weight-of-the-unsaid",
       "tags": [
@@ -313,17 +324,6 @@
         "mindset"
       ],
       "conceptSummary": "This essay connects to the 'Friction' theme by arguing that avoiding necessary communicative friction leads to a heavier, more damaging internal and relational resistance over time, highlighting the hidden costs of an overemphasis on ease in communication."
-    },
-    {
-      "date": "2026-10-19",
-      "slug": "weight-of-ease",
-      "tags": [
-        "friction",
-        "mindset",
-        "discipline",
-        "design"
-      ],
-      "conceptSummary": "This micro-essay connects to the 'Friction' theme by arguing that while removing friction often seems desirable, an overemphasis on ease can diminish our inherent capacities and satisfaction, highlighting the unexpected costs of a friction-free existence."
     }
   ]
 }
