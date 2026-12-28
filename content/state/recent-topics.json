@@ -1,6 +1,17 @@
 {
   "window": [
     {
+      "date": "2026-12-28",
+      "slug": "the-weight-of-unspent-days",
+      "tags": [
+        "mindset",
+        "decisions",
+        "foundations",
+        "discipline"
+      ],
+      "conceptSummary": "This piece addresses the monthly theme of endings by arguing that true closure at year-end involves abandoning dead loops rather than frantically trying to finish everything."
+    },
+    {
       "date": "2026-12-25",
       "slug": "on-leaving-things-unfinished",
       "tags": [
@@ -313,17 +324,6 @@
         "mindset"
       ],
       "conceptSummary": "This micro-essay connects to the 'Friction' theme by arguing that avoiding necessary communicative friction leads to a heavier, more damaging internal and relational resistance over time, highlighting the hidden costs of an overemphasis on ease in communication."
-    },
-    {
-      "date": "2026-10-20",
-      "slug": "weight-of-unsaid",
-      "tags": [
-        "friction",
-        "communication",
-        "connection",
-        "mindset"
-      ],
-      "conceptSummary": "This essay connects to the 'Friction' theme by arguing that avoiding necessary communicative friction leads to a heavier, more damaging internal and relational resistance over time, highlighting the hidden costs of an overemphasis on ease in communication."
     }
   ]
 }
